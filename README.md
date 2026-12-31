@@ -7,7 +7,7 @@ I'm passionate about technology, problem-solving and building projects that solv
 
 ## 💻 About Me
 
-- 🎓 Pursuing B.Tech in CSE (AI & ML)
+- 🎓 Pursuing B.Tech in CS (AI & ML)
 - 🌱 Currently learning Python, Java, SQL and Machine Learning
 - 🤖 Interested in Artificial Intelligence and Data Science
 - 💡 Exploring software development and real-world applications
